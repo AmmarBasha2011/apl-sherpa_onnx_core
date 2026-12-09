@@ -1,20 +1,20 @@
 {
-  "name": "sherpa_onnx_core",
-  "package": "sherpa-onnx-core",
-  "version": "1.0.0",
-  "title": "مكتبة sherpa_onnx_core — مكتبة sherpa_onnx للغة APL للغة APL",
-  "description": "مكتبة sherpa_onnx للغة APL. كلمات عربية للغة APL تلف حزمة sherpa_onnx.",
-  "entry": "sherpa_onnx_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sherpa-onnx-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sherpa_onnx_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sherpa_onnx_core"
+ "name": "sherpa_onnx_core",
+ "package": "sherpa-onnx-core",
+ "version": "1.0.0",
+ "title": "مكتبة sherpa_onnx_core للغة APL",
+ "description": "مكتبة sherpa_onnx للغة APL. كلمات عربية للغة APL تلف حزمة sherpa_onnx.",
+ "entry": "sherpa_onnx_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sherpa-onnx-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sherpa_onnx_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sherpa_onnx_core"
 }
