@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة sherpa_onnx_core للغة APL
 
 مكتبة sherpa_onnx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sherpa_onnx`.
